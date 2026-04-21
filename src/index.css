@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+}
+
+.container {
+  width: 1200px;
+  margin: 0px auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[data-animate] {
+  opacity: 0;
+}
+
+@font-face {
+  font-family: 'Chronicle Display';
+  src: url('./fonts/chroniclediplaysemibold.otf');
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('./fonts/gilroybold.ttf');
+}
