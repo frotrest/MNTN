@@ -1,8 +1,8 @@
 import React from 'react';
 import Container from '../../Container';
-import StepOne from '@assets/step-one.png';
-import StepTwo from '@assets/step-two.png';
-import StepThree from '@assets/step-three.png';
+import StepOne from '@assets/step-one.webp';
+import StepTwo from '@assets/step-two.webp';
+import StepThree from '@assets/step-three.webp';
 import { FaLongArrowAltRight } from 'react-icons/fa';
 
 const Step = () => {
@@ -77,6 +77,7 @@ const Step = () => {
                   src={item.img}
                   alt={item.title}
                   className="w-full h-auto shadow-2xl"
+                  loading="lazy"
                 />
               </div>
             </Container>
