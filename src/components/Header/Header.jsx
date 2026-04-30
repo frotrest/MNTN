@@ -1,7 +1,7 @@
 import React from 'react';
 import Container from '../../Container';
 import { FaR, FaRegCircleUser } from 'react-icons/fa6';
-import heroImg from '@assets/hero.png';
+import heroImg from '@assets/hero.webp';
 
 const Header = ({ children }) => {
   const headerStyle = {
